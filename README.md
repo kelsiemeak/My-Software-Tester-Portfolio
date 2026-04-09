@@ -2,7 +2,7 @@
 
 ## About Me
 - 👋Hi! I'm Kelsie and I'm passionate about Software Testing!
-- 👩‍💻I'm currently learning [The Complete SQL Bootcamp (30 Hours): Go from Zero to Hero](udemy.com/course/the-complete-sql-bootcamp-30-hours-go-from-zero-to-hero/?srsltid=AfmBOoo2XUaBLzKFvM30TXcKVlUOMCwVDoJ0YPFIjf165IsNpKdYEn1q)
+- 👩‍💻I'm currently learning [Playwright: Web Automation Testing From Zero to Hero](https://www.udemy.com/course/playwright-from-zero-to-hero/)
 - 💬How to reach me [Linkedin](https://uk.linkedin.com/in/kelsie-meakin-a87573346)
 - 🧪I hold a degree in Medical Bioscience 
 
@@ -11,7 +11,8 @@
 
 | Certification | Issuer | Year |
 |---------------|--------|------|
-| The Complete SQL Bootcamp (30 Hours): Go from Zero to Hero | Udemy | In progress |
+| Playwright: Web Automation Testing From Zero to Hero | Udemy | In Progress |
+| The Complete SQL Bootcamp (30 Hours): Go from Zero to Hero | Udemy | 2025 |
 | Postman Student Expert | Postman | 2025 |
 | Test Automation Foundations | Udemy | 2024 |
 | SQL Programming Basics | Udemy | 2023 |
